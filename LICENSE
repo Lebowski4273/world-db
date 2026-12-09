@@ -1,0 +1,19 @@
+CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+
+world database, open-data edition (world.sql, world.db), the README files
+and the file NOTICE
+
+To the extent possible under law, Martin Schulte has waived all copyright and
+related or neighboring rights to this work. This work is published from
+Germany.
+
+You can copy, modify, distribute and use the work, even for commercial
+purposes, all without asking permission and without attribution.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Summary:         https://creativecommons.org/publicdomain/zero/1.0/
+
+The database contains no data from the original MySQL sample database world.
+All values were taken from public-domain or CC0 sources or are plain facts,
+including the city names in the local language (city.LocalName, from Wikidata,
+CC0); see the file NOTICE.

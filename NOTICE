@@ -1,0 +1,45 @@
+Sources of the data in this repository
+======================================
+
+The database was compiled from scratch on 9 December 2026. It contains no data
+from the MySQL sample database world; only the names of the tables and columns
+were kept so that existing exercises still work. All sources below are public
+domain, CC0 or provide plain facts. No attribution is legally required; it is
+given here so that every value can be traced.
+
+1. Wikidata
+   Source:   https://www.wikidata.org/ (SPARQL: https://query.wikidata.org/)
+   License:  CC0 1.0
+   Used:     country items and names; cities (items classified as city, Q515
+             or a subclass, plus the US city classes, with at least 100,000
+             inhabitants, and all capitals); city names, populations and
+             first-level administrative divisions (city.District); city names
+             in the local language (city.LocalName, property P1705 or the
+             label in the official language); capitals;
+             country population and GDP where newer than the Factbook;
+             earlier-year GDP (GNPOld).
+
+2. CIA World Factbook
+   Source:   https://www.cia.gov/the-world-factbook/
+             JSON edition: https://github.com/factbook/factbook.json
+   License:  Public domain (work of the United States Government,
+             17 U.S.C. § 105)
+   Used:     population, life expectancy, GDP (official exchange rate), area,
+             independence, government type, local short names, languages with
+             percentages. Where neither the Factbook nor source 5 gives a share,
+             countrylanguage.Percentage is NULL (unknown).
+
+3. UN M49 standard (United Nations Statistics Division)
+   Source:   https://unstats.un.org/unsd/methodology/m49/overview/
+   Used:     continent, sub-region (country.Region), ISO alpha-2 codes.
+             Facts from a public statistical standard.
+
+4. Heads of state and heads of government
+   Researched on 7-9 December 2026 from the English Wikipedia list of current
+   heads of state and government, with recent changes checked against news
+   reports and government websites. Only facts (names) were taken.
+
+5. Language shares of eleven large countries
+   Germany, Brazil, China, Türkiye, Iran, Indonesia, United Kingdom, Vietnam,
+   Egypt, India, Philippines: percentages from the English Wikipedia articles
+   "Languages of ...". Only facts (figures) were taken.
