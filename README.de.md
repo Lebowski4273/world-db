@@ -3,7 +3,7 @@
 # world-Datenbank mit aktuellen Daten (Dezember 2026)
 
 Dies ist die MySQL-Beispieldatenbank world (`world-db.tar.gz` von
-downloads.mysql.com) mit neuen Daten. Die Zahlen im Original sind rund 30 Jahre
+downloads.mysql.com) mit neuen Daten. Die Daten im Original sind rund 30 Jahre
 alt. In dieser sind Einwohner, Lebenserwartung, BIP, Staatsoberhäupter, Städte 
 und Sprachen neu recherchiert. (Stand 9. Dezember 2026)
 
